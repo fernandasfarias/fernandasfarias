@@ -38,16 +38,6 @@
   <img src="https://skillicons.dev/icons?i=python&theme=light" />
 </p>
 
-### ↪ Engenharia de Software
-
-- Arquitetura MVC
-- Refatoração de código
-- APIs REST
-- GitFlow
-- Modelagem de dados
-- Migrations
-
-
 ## 💻 Projetos
 
 <table>
