@@ -35,7 +35,7 @@
   <h4> Federal University of Sergipe / Universidade Federal de Sergipe (UFS) </h4>
 </div>
 
-- **Role**: Undergraduate Researcher in **Software Engineering** and **Artificial Inteligence** | *Nov 2026 – Present*
+- **Role**: Undergraduate Researcher in **Software Engineering** and **Artificial Intelligence** | *Nov 2026 – Present*
   - Conducted empirical research analyzing software processes, code quality, and repository metrics to author scientific papers and propose evidence-based improvements.
 
 ---
