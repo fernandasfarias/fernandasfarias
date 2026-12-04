@@ -125,12 +125,12 @@
 ---
 
 <div align="center">
-  <h3>5. My personal studies</h3>
+  <h3>5. My personal studies (In progress)</h3>
   <table>
     <thead>
       <tr>
         <th>Study Laboratory Name</th>
-        <th>Link</th>
+        <th>Links</th>
       </tr>
     </thead>
     <tbody>
