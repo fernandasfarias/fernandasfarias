@@ -35,11 +35,8 @@
   <h4> Federal University of Sergipe / Universidade Federal de Sergipe (UFS) </h4>
 </div>
 
-- **Role**: Undergraduate Researcher in **Software Engineering** | *Nov 2026 – Present*
+- **Role**: Undergraduate Researcher in **Software Engineering** and **Artificial Inteligence** | *Nov 2026 – Present*
   - Conducted empirical research analyzing software processes, code quality, and repository metrics to author scientific papers and propose evidence-based improvements.
-
-- **Role**: Undergraduate Researcher in **Deep Learning** | *Dec 2026 – Present*
-  - Developed and evaluated Deep Learning and Computer Vision models for automated medical image analysis (glaucoma screening using the JustRAIGS dataset), focusing on diagnostic accuracy and explainability.
 
 ---
 
