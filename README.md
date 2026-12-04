@@ -81,7 +81,7 @@
     </thead>
     <tbody>
       <tr>
-        <td><strong>🚀 TaskFlow</strong></td>
+        <td><strong>TaskFlow</strong></td>
         <td>Software Engineer and Web Development</td>
         <td>Web-based project management system.<br>Project in Portuguese, feel free to use your browser's translation feature.</td>
         <td>React<br>Spring Boot<br>PostgreSQL</td>
@@ -89,6 +89,33 @@
           <a href="https://github.com/fernandasfarias/taskFlow-frontEnd">Frontend</a><br>
           <a href="https://github.com/fernandasfarias/taskFlow-backend">Backend</a><br>
           <a href="https://taskflow-project-sw.netlify.app/">Live Demo</a>
+        </td>
+      </tr>
+        <tr>
+        <td><strong>PetCare</strong></td>
+        <td>FrontEnd develop</td>
+        <td>Project made for trainee stage at Softeam (Computer Junior Enterprise)</td>
+        <td>HTML<br>CSS<br>JavaScript<br>GitFlow</td>
+        <td>
+          <a href="https://fernandasfarias.github.io/petCare/">Link</a><br>
+        </td>
+      </tr>
+        <tr>
+        <td><strong>Library System</strong></td>
+        <td>OOP and Logic Programming</td>
+        <td>Project to practice OOP in Python</td>
+        <td>Python</td>
+        <td>
+          <a href="https://github.com/fernandasfarias/library-system-oop-python">Link</a><br>
+        </td>
+      </tr>
+       <tr>
+        <td><strong>SciConnect</strong></td>
+        <td>AI made and Business Thinking</td>
+        <td>Project made to create a solution of a problem at our university</td>
+        <td>Google AI Studio</td>
+        <td>
+          <a href="https://sciconnect-ufs-621497178233.us-west1.run.app/">Link</a><br>
         </td>
       </tr>
     </tbody>
