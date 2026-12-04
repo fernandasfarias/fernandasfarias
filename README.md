@@ -164,7 +164,7 @@
 ---
 
 <div align="center">
-  <h3>6. GitHub Metrics</h3>
+  <h3>7. GitHub Metrics</h3>
   <p>
     <img height="140" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fernandasfarias&theme=tokyonight" alt="GitHub Stats" />
     <img height="140" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fernandasfarias&theme=tokyonight" alt="Top Languages" />
