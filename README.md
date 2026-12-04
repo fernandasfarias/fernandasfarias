@@ -84,7 +84,7 @@
     <tbody>
       <tr>
         <td><strong>🚀 TaskFlow</strong></td>
-        <td>Web-based project management system.</td>
+        <td>Web-based project management system.<br>Project in Portuguese, feel free to use your browser's translation feature.</td>
         <td>React<br>Spring Boot<br>PostgreSQL</td>
         <td>
           <a href="https://github.com/fernandasfarias/taskFlow-frontEnd">Frontend</a><br>
