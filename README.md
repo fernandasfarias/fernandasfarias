@@ -73,6 +73,7 @@
     <thead>
       <tr>
         <th>Project</th>
+        <th>Type</th>
         <th>Description</th>
         <th>Technologies</th>
         <th>Links</th>
@@ -81,6 +82,7 @@
     <tbody>
       <tr>
         <td><strong>🚀 TaskFlow</strong></td>
+        <td>Software Engineer and Web Development</td>
         <td>Web-based project management system.<br>Project in Portuguese, feel free to use your browser's translation feature.</td>
         <td>React<br>Spring Boot<br>PostgreSQL</td>
         <td>
@@ -96,7 +98,35 @@
 ---
 
 <div align="center">
-  <h3>5. Connect with me</h3>
+  <h3>5. My personal studies</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Study Laboratory Name</th>
+        <th>Link</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>SQL Studies</strong></td>
+        <td>
+          <a href="http://github.com/fernandasfarias/sql-studies">SQL</a><br>
+        </td>
+      </tr>
+      <tr>
+        <td><strong>Deep Learning Studies</strong></td>
+        <td>
+          <a href="https://github.com/fernandasfarias/deep-learning-studies">Deep Learning</a><br>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+---
+
+<div align="center">
+  <h3>6. Connect with me</h3>
   <p>
     <a href="https://www.linkedin.com/in/fernandaafariass" target="_blank">
       <img src="https://skillicons.dev/icons?i=linkedin&theme=light" height="45" alt="LinkedIn" />
