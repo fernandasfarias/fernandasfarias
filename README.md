@@ -3,8 +3,10 @@
     <img src="https://github.com/user-attachments/assets/e844ade2-53be-46ce-a735-6c49700e7744" width="85" align="absmiddle" alt="Neural Network" />
     Fernanda Farias
   </h1>
-  <h3>Information Systems Student (UFS) & Software Engineering and Deep Learning Researcher</h3><br>
+  <h3>Information Systems Student (UFS) & Software Engineering and Deep Learning Researcher</h3>
 </div>
+
+---
 
 <div align="center">
   <h3>1. Who am I?</h3>
@@ -24,13 +26,8 @@
   <h4> Court of Justice of the State of Sergipe / Tribunal de Justiça do estado de Sergipe (TJSE) </h4>
 </div>
 
-- **Role**:  Full Stack Software Developer Intern
-- **Period**: Sep 2026 – Present
-- **Core responsability**: Acted as a Full Stack Developer, implementing updates and new features for eproc (the electronic judicial process system) using the MVC (Model-View-Controller) architecture.
-- **Additional responsability**:
-  - **Version Control & Collaboration**: Collaborated with multidisciplinary teams using Git for version control, participating in code reviews and following software engineering best practices.
-  - **Testing & Documentation**: Performed functional testing and maintained technical documentation for system updates and newly implemented modules.
-  - **Maintenance & Debugging**: Investigated, debugged, and resolved system issues to improve the stability, performance, and usability of judicial workflows.
+- **Role**: Full Stack Software Developer Intern | *Sep 2026 – Present*
+  - Implemented updates and new features for **eproc** (electronic judicial process system) using the MVC architecture, performing debugging, functional testing, technical documentation, and Git-based team collaboration.
 
 ---
 
@@ -38,17 +35,11 @@
   <h4> Federal University of Sergipe / Universidade Federal de Sergipe (UFS) </h4>
 </div>
 
-- **Role**: Undergraduate Researcher in **Software Engineering**
-- **Period**: nov. 2026 – Present
-- **Core responsibility**: Conducted scientific research in Software Engineering, analyzing software development processes, code quality, and architectural patterns to propose evidence-based improvements.
-- **Additional responsibilities**:
-  - **Literature Review & Methodology**: Performed systematic literature reviews and designed empirical studies to investigate software engineering challenges and best practices.
-  - **Data Collection & Analysis**: Collected, processed, and analyzed software repository metrics (such as GitHub data, code smells, and test coverage) using data analysis tools.
-  - **Scientific Writing & Dissemination**: Authored technical reports and scientific papers, presenting research findings at academic workshops and conferences.<br>
+- **Role**: Undergraduate Researcher in **Software Engineering** | *Nov 2026 – Present*
+  - Conducted empirical research analyzing software processes, code quality, and repository metrics to author scientific papers and propose evidence-based improvements.
 
-- **Role**: Undergraduate Researcher in **Deep Learning**
-- **Period**: dec. 2026 – Present
-- **Core responsibility**: Conducted scientific research in Deep Learning and Computer Vision, developing and evaluating neural network models for automated medical image analysis (such as glaucoma screening using the JustRAIGS dataset).
+- **Role**: Undergraduate Researcher in **Deep Learning** | *Dec 2026 – Present*
+  - Developed and evaluated Deep Learning and Computer Vision models for automated medical image analysis (glaucoma screening using the JustRAIGS dataset), focusing on diagnostic accuracy and explainability.
 
 ---
 
@@ -81,7 +72,6 @@
 
 <div align="center">
   <h3>4. Featured Projects</h3>
-  <br>
   <table>
     <thead>
       <tr>
@@ -110,10 +100,20 @@
 
 <div align="center">
   <h3>5. Connect with me</h3>
-  <br>
   <p>
     <a href="https://www.linkedin.com/in/fernandaafariass" target="_blank">
       <img src="https://skillicons.dev/icons?i=linkedin&theme=light" height="45" alt="LinkedIn" />
     </a>
+  </p>
+</div>
+
+---
+
+<div align="center">
+  <h3>6. GitHub Metrics</h3>
+  <p>
+    <img height="140" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fernandasfarias&theme=tokyonight" alt="GitHub Stats" />
+    <img height="140" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fernandasfarias&theme=tokyonight" alt="Top Languages" />
+    <img height="140" src="https://streak-stats.demolab.com?user=fernandasfarias&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   </p>
 </div>
