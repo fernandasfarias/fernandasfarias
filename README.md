@@ -97,7 +97,7 @@
         <td>Project made for trainee stage at Softeam (Computer Junior Enterprise)</td>
         <td>HTML<br>CSS<br>JavaScript<br>GitFlow</td>
         <td>
-          <a href="https://fernandasfarias.github.io/petCare/">Link</a><br>
+          <a href="https://fernandasfarias.github.io/petCare/">Demo</a><br>
         </td>
       </tr>
         <tr>
@@ -106,7 +106,7 @@
         <td>Project to practice OOP in Python</td>
         <td>Python</td>
         <td>
-          <a href="https://github.com/fernandasfarias/library-system-oop-python">Link</a><br>
+          <a href="https://github.com/fernandasfarias/library-system-oop-python">Repository</a><br>
         </td>
       </tr>
        <tr>
@@ -115,7 +115,7 @@
         <td>Project made to create a solution of a problem at our university</td>
         <td>Google AI Studio</td>
         <td>
-          <a href="https://sciconnect-ufs-621497178233.us-west1.run.app/">Link</a><br>
+          <a href="https://sciconnect-ufs-621497178233.us-west1.run.app/">Demo</a><br>
         </td>
       </tr>
     </tbody>
@@ -137,13 +137,13 @@
       <tr>
         <td><strong>SQL Studies</strong></td>
         <td>
-          <a href="http://github.com/fernandasfarias/sql-studies">SQL</a><br>
+          <a href="http://github.com/fernandasfarias/sql-studies">Repository</a><br>
         </td>
       </tr>
       <tr>
         <td><strong>Deep Learning Studies</strong></td>
         <td>
-          <a href="https://github.com/fernandasfarias/deep-learning-studies">Deep Learning</a><br>
+          <a href="https://github.com/fernandasfarias/deep-learning-studies">Repository</a><br>
         </td>
       </tr>
     </tbody>
