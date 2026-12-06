@@ -3,7 +3,7 @@
     <img src="https://github.com/user-attachments/assets/e844ade2-53be-46ce-a735-6c49700e7744" width="85" align="absmiddle" alt="Neural Network" />
     Fernanda Farias
   </h1>
-  <h3>Information Systems Student (UFS) & Software Engineering and Artificial Intelligence Researcher</h3>
+  <h3>Information Systems Student | Data Analyst | Software Engineering Researcher</h3>
 </div>
 
 ---
@@ -35,7 +35,7 @@
   <h4> Federal University of Sergipe / Universidade Federal de Sergipe (UFS) </h4>
 </div>
 
-- **Role**: Undergraduate Researcher in **Software Engineering** and **Artificial Intelligence** | *Nov 2026 – Present*
+- **Role**: Undergraduate Researcher in **Software Engineering** | *Nov 2026 – Present*
   - Conducted empirical research analyzing software processes, code quality, and repository metrics to author scientific papers and propose evidence-based improvements.
 
 ---
@@ -89,61 +89,6 @@
           <a href="https://github.com/fernandasfarias/taskFlow-frontEnd">Frontend</a><br>
           <a href="https://github.com/fernandasfarias/taskFlow-backend">Backend</a><br>
           <a href="https://taskflow-project-sw.netlify.app/">Live Demo</a>
-        </td>
-      </tr>
-        <tr>
-        <td><strong>PetCare</strong></td>
-        <td>FrontEnd develop</td>
-        <td>Project made for trainee stage at Softeam (Computer Junior Enterprise)</td>
-        <td>HTML<br>CSS<br>JavaScript<br>GitFlow</td>
-        <td>
-          <a href="https://fernandasfarias.github.io/petCare/">Demo</a><br>
-        </td>
-      </tr>
-        <tr>
-        <td><strong>Library System</strong></td>
-        <td>OOP and Logic Programming</td>
-        <td>Project to practice OOP in Python</td>
-        <td>Python</td>
-        <td>
-          <a href="https://github.com/fernandasfarias/library-system-oop-python">Repository</a><br>
-        </td>
-      </tr>
-       <tr>
-        <td><strong>SciConnect</strong></td>
-        <td>AI made and Business Thinking</td>
-        <td>Project made to create a solution of a problem at our university</td>
-        <td>Google AI Studio</td>
-        <td>
-          <a href="https://sciconnect-ufs-621497178233.us-west1.run.app/">Demo</a><br>
-        </td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-
----
-
-<div align="center">
-  <h3>5. My personal studies (In progress)</h3>
-  <table>
-    <thead>
-      <tr>
-        <th>Study Laboratory Name</th>
-        <th>Links</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>SQL Studies</strong></td>
-        <td>
-          <a href="http://github.com/fernandasfarias/sql-studies">Repository</a><br>
-        </td>
-      </tr>
-      <tr>
-        <td><strong>Deep Learning Studies</strong></td>
-        <td>
-          <a href="https://github.com/fernandasfarias/deep-learning-studies">Repository</a><br>
         </td>
       </tr>
     </tbody>
