@@ -3,7 +3,7 @@
     <img src="https://github.com/user-attachments/assets/e844ade2-53be-46ce-a735-6c49700e7744" width="85" align="absmiddle" alt="Neural Network" />
     Fernanda Farias
   </h1>
-  <h3>Information Systems Student | Data Analyst | Software Engineering Researcher</h3>
+  <h3>Information Systems Student | Software Engineering Researcher</h3>
 </div>
 
 ---
